@@ -1,29 +1,30 @@
 # AmPolo Support
 
-Welcome to AmPolo, a visual Markdown editor for AI conversations, research, notes and multimedia documents.
+AmPolo is a native visual Markdown editor for Mac, designed for notes, research, writing and multimedia documents.
 
 ## Getting started
 
-- Create or open a Markdown document.
-- Copy and paste content from your favorite AI assistant.
+- Create a Markdown document or use File → Open to open an existing document.
+- Use File → Open Folder to select a workspace and grant access to its files.
+- Paste content from other applications, including AI conversations.
 - Add images, links, mathematical formulas, code and Mermaid diagrams.
-- Organize images using the Photo Stack system.
-- Insert YouTube links to embed videos.
-- Export your documents as PDF, PNG or JPEG.
+- Organize images with Photo Stack and embed YouTube videos.
+- Export documents as PDF, PNG or JPEG.
 
 ## Troubleshooting
 
-- If external images or YouTube videos do not load, check your internet connection and whether the original content is available.
-- If a document cannot be opened or saved, check file and folder permissions and available storage.
-- If you encounter an unexpected issue, save your work and restart AmPolo.
+- If remote images or YouTube videos do not load, check your connection and whether the external content is available.
+- If a document cannot be opened or saved, use the file or folder picker to reselect the location. Opening a standalone file may not grant permission to create assets alongside it.
+- Check available storage if saving or exporting fails.
+- If you experience an unexpected problem, save your work and restart AmPolo.
 
 ## Contact and bug reports
 
-For technical support, questions, feedback or feature requests, contact:
+For technical support, feedback and feature requests, contact:
 
 **Email:** [jakewinrate@yahoo.com](mailto:jakewinrate@yahoo.com)
 
-When reporting an issue, please include your AmPolo version, operating system version, a description of the problem and steps to reproduce it. Screenshots are helpful but optional. Please remove private or sensitive information before sharing documents or screenshots.
+Include the AmPolo version, macOS version, a brief description and reproducible steps. Screenshots are optional. Remove private or sensitive information before sharing anything.
 
 ## Privacy
 
